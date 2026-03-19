@@ -1,0 +1,11 @@
+# Python system files
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project results
+investment.txt
+investment.csv
